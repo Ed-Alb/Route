@@ -7,7 +7,7 @@ def decrypt(key):
 
 def main():
     answer = "??????"
-    key = "tricky"
+    key = "tricky" # It stays like this.
     res = obscure_answer(answer, key)
     print(res) # ...
 
