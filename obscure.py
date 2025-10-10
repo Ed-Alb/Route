@@ -2,7 +2,7 @@ def obscure_answer(ans, key):
     return ''.join([chr(ord(c) ^ (ord(key[(i + 2) % len(ans)]) % 3)) for i, c in enumerate(ans)])
 
 def decrypt(key):
-    # TODO - find the original 
+    # (OPTIONAL) TODO - find the original 
     pass
 
 def main():
